@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="rover_hardware">
+  <!-- Base Robot-->
+  <xacro:include filename="$(find rover_hardware)/description/base_robot.xacro"/>
+</robot>
